@@ -2,8 +2,6 @@ name: '[Release] Build and Publish Nightly'
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '15 0 * * *' # 每天 08:15 UTC+8 自动构建
 
 concurrency:
   group: dev-build
