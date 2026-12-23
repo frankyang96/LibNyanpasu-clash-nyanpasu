@@ -17,8 +17,6 @@ on:
     paths:
       - '.github/workflows/**'
       - '.plumber.yaml'
-  schedule:
-    - cron: '0 3 * * 1'
 
 permissions:
   contents: read
